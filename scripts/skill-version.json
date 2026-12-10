@@ -1,0 +1,20 @@
+{
+  "repository": "VeryMath/AI4Math-Writing",
+  "ref": "main",
+  "skills": {
+    "SKILL.md": ".",
+    "skills/math-beamer/SKILL.md": "skills/math-beamer",
+    "skills/paper-writing/SKILL.md": "skills/paper-writing",
+    "skills/paper-writing/skills/claim-evidence-ledger/SKILL.md": "skills/paper-writing",
+    "skills/paper-writing/skills/formula-environment-and-readability/SKILL.md": "skills/paper-writing",
+    "skills/paper-writing/skills/latex-build-and-layout-audit/SKILL.md": "skills/paper-writing",
+    "skills/paper-writing/skills/notation-and-variable-consistency/SKILL.md": "skills/paper-writing",
+    "skills/paper-writing/skills/paper-skeleton-and-logical-architecture/SKILL.md": "skills/paper-writing",
+    "skills/paper-writing/skills/proof-obligation-and-assumption-audit/SKILL.md": "skills/paper-writing"
+  },
+  "dependencies": {},
+  "readmes": [
+    "README.md",
+    "README.zh-CN.md"
+  ]
+}

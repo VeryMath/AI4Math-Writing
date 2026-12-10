@@ -17,6 +17,10 @@
   <a href="https://github.com/VeryMath/AI4Math-Writing"><img alt="GitHub Stars" src="https://img.shields.io/github/stars/VeryMath/AI4Math-Writing?style=social"></a>
 </p>
 
+## 更新记录
+
+- **2026-12-10** — 增加基于 Git Tree SHA 的 Skill 版本检查、本地修改保护、科研任务版本记录及持续集成验证。
+
 ## 这个仓库是什么
 
 这个仓库是 AI4Math 论文写作方向的技能入口。它不替代来源证据、证明检查或实验验证；它提供的是一个让 coding agent 基于已给材料起草、修改和审查数学论文文本的结构化 workflow。
@@ -110,3 +114,8 @@ python3 -m unittest discover -s tests -v
 ## 安全边界
 
 不要提交私有草稿、未公开审稿材料、保密实验日志、API key、`.env` 文件或生成缓存。公开示例和模板应保持来源中性，并确认可以再分发。
+
+
+## Skill 版本维护
+
+保留完整 Git 仓库及原有链接安装方式。使用 Python 3.10+ 和 Git 运行 `scripts/check_skill_version.py`，传入 `--skill` 指定的绝对 SKILL.md 路径和 `--task-dir` 指定的任务记录目录（位于安装仓库之外）。检查仅获取 Git 对象，更新须经用户批准；任务期间固定版本。无 Git 历史的独立副本无法确认来源版本。修改 Skill 时在各根 README 增加日期和一句说明，CI 检查覆盖情况及更新记录。
