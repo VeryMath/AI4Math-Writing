@@ -18,6 +18,10 @@ review, and submission-ready LaTeX checks.
   <a href="https://github.com/VeryMath/AI4Math-Writing"><img alt="GitHub stars" src="https://img.shields.io/github/stars/VeryMath/AI4Math-Writing?style=social"></a>
 </p>
 
+## Changelog
+
+- **2026-12-10** — Add Git Tree SHA version checks, local-change protection, task version records, and CI validation for Skills.
+
 ## What This Repository Is
 
 This repository is the AI4Math home for mathematical paper-writing skills. It
@@ -121,3 +125,8 @@ declared in each `template.yaml`.
 Do not commit private drafts, unpublished reviewer material, confidential
 experiment logs, API keys, `.env` files, or generated caches. Public examples
 and templates should be source-neutral and safe to redistribute.
+
+
+## Skill Version Maintenance
+
+Keep the full Git checkout and existing linked installation. Run `scripts/check_skill_version.py` with Python 3.10+ and Git, passing `--skill` with the absolute SKILL.md path and `--task-dir` with a task record directory outside the installed repository. Checks only fetch Git objects; updates require approval and the selected version remains fixed during a task. Copies without Git history cannot establish a source version. Add one dated changelog sentence to every root README when changing Skills; CI verifies coverage and changelog entries.
