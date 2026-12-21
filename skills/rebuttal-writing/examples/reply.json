@@ -1,0 +1,7 @@
+{
+  "comments": ["R1", "R2"],
+  "responses": [
+    {"id":"R1","status":"agree","reply":"We omitted the norm of the constant function. Proposition 1 now includes that norm and the equality example at T=4.","excerpt":"The endpoint gap is at most √T times the L²(dt) norm of v."},
+    {"id":"R2","status":"clarify","reply":"We now distinguish the time integral from the normalized mean and give both constants below Proposition 1.","excerpt":"For the root mean square under dt/T the factor is T."}
+  ]
+}

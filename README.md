@@ -8,7 +8,7 @@ review, and submission-ready LaTeX checks.
 [中文说明](README.zh-CN.md) · [Contributors](CONTRIBUTORS.md) · [Skill packages](#skill-packages) · [Installation](#installation) · [Quick start](#quick-start) · [Security model](#security-and-scope)
 
 ![version](https://img.shields.io/badge/version-0.1.0-blue)
-![skills](https://img.shields.io/badge/skills-2-2ea44f)
+![skills](https://img.shields.io/badge/skills-5-2ea44f)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
 </div>
@@ -20,6 +20,7 @@ review, and submission-ready LaTeX checks.
 
 ## Changelog
 
+- **2026-12-21** — Add a referee report, a response with revision checks and a printable A1 poster.
 - **2026-12-10** — Add a host-independent Skill Version Check Protocol with Git Tree SHA update checks, local-change protection, research task version records, and CI validation.
 
 ## What This Repository Is
@@ -36,6 +37,9 @@ Use the root page as the public map, then open the package-local README and
 
 | Package | Use it for | Start here |
 | --- | --- | --- |
+| [math-paper-review](skills/math-paper-review/) | Assess a mathematical manuscript | [Report](skills/math-paper-review/README.md) |
+| [rebuttal-writing](skills/rebuttal-writing/) | Map comments to manuscript revisions | [Reply](skills/rebuttal-writing/README.md) |
+| [research-poster](skills/research-poster/) | Build and check a print poster | [A1 example](skills/research-poster/README.md) |
 | [`paper-writing`](skills/paper-writing/) | Draft, revise, structure, and audit mathematical papers from supplied sources, including claim-evidence review, proof-obligation checks, notation checks, formula readability, and LaTeX preflight. | [`README`](skills/paper-writing/README.md) · [`SKILL`](skills/paper-writing/SKILL.md) |
 | [`math-beamer`](skills/math-beamer/) | Build source-grounded mathematical Beamer decks, choose auditable templates, compile them, inspect layout, and maintain a slide-to-source ledger. | [`README`](skills/math-beamer/README.md) · [`SKILL`](skills/math-beamer/SKILL.md) · [`gallery`](skills/math-beamer/templates/preview-gallery.md) |
 
@@ -51,6 +55,9 @@ Please install this AI4Math Skill for me.
 Repository: https://github.com/VeryMath/AI4Math-Writing.git
 Branch: main
 Skill paths:
+- skills/math-paper-review
+- skills/rebuttal-writing
+- skills/research-poster
 - skills/paper-writing
 - skills/math-beamer
 
@@ -69,6 +76,9 @@ Manual fallback for Codex-style local discovery:
 git clone https://github.com/VeryMath/AI4Math-Writing.git
 cd AI4Math-Writing
 mkdir -p ~/.codex/skills
+ln -s "$PWD/skills/math-paper-review" ~/.codex/skills/math-paper-review
+ln -s "$PWD/skills/rebuttal-writing" ~/.codex/skills/rebuttal-writing
+ln -s "$PWD/skills/research-poster" ~/.codex/skills/research-poster
 ln -s "$PWD/skills/paper-writing" ~/.codex/skills/paper-writing
 ln -s "$PWD/skills/math-beamer" ~/.codex/skills/math-beamer
 ```
@@ -99,15 +109,7 @@ skills/math-beamer/SKILL.md
 
 ## Repository Layout
 
-```text
-AI4Math-Writing/
-├── README.md
-├── README.zh-CN.md
-├── SKILL.md
-└── skills/
-    ├── paper-writing/
-    └── math-beamer/
-```
+The [router](SKILL.md) selects a package under [skills](skills/). Keep the full checkout when linking an entrypoint. The [version manifest](scripts/skill-version.json) lists source paths and shared dependencies.
 
 ## Validation
 
