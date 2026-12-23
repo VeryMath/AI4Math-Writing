@@ -1,0 +1,65 @@
+\documentclass{article}
+\usepackage[paperwidth=841mm,paperheight=594mm,margin=36mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,xcolor,tikz}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\definecolor{ink}{HTML}{112D42}
+\definecolor{teal}{HTML}{006D66}
+\definecolor{rust}{HTML}{A53D22}
+\newcommand{\labeltext}[1]{{\color{teal}\sffamily\bfseries\fontsize{31}{39}\selectfont #1\par}}
+\newcommand{\bodytext}{\fontsize{34}{47}\selectfont}
+\begin{document}
+\color{ink}\sffamily\bodytext
+\labeltext{ANALYSIS \quad / \quad SHARP INEQUALITIES \hfill RESEARCH NOTE \quad 01}
+\vspace{14mm}
+{\fontsize{88}{98}\selectfont\bfseries Endpoint error grows with the time horizon\par}
+\vspace{10mm}
+{\color{teal}\rule{\linewidth}{3pt}}\par
+\vspace{13mm}
+Let $X,Y:[0,T]\to\mathbb R$ be absolutely continuous with $X(0)=Y(0)$, $T>0$ and $v=X'-Y'\in L^2(dt)$.
+\vspace{8mm}
+{\fontsize{64}{80}\selectfont\color{teal}
+\[
+ |X(T)-Y(T)|\ \leq\ \sqrt{T}\,\biggl(\int_0^T |v(t)|^2\,dt\biggr)^{1/2}
+\]}
+\vspace{11mm}
+\begin{minipage}[t]{0.45\linewidth}
+\labeltext{01 \quad The missing factor}
+\vspace{9mm}
+The endpoint difference equals the integral of $v$. Cauchy--Schwarz pairs $v$ with the constant function $1$.
+\[
+ \left|\int_0^T v(t)\,dt\right|
+ \leq \|1\|_2\,\|v\|_2,\qquad \|1\|_2=\sqrt T .
+\]
+Every nonzero constant velocity gap attains equality. No smaller factor works for all trajectories on that interval.
+\par\vspace{15mm}
+\labeltext{02 \quad Changing the measure}
+\vspace{9mm}
+If the input is a root mean square under $dt/T$, multiply it by $T$ to get the same bound. Specify the measure before comparing errors.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+\labeltext{03 \quad A unit velocity gap}
+\vspace{7mm}
+Take $X(t)=0$ and $Y(t)=t$. The distance is $T$ and the integrated norm is $\sqrt T$.
+\par\vspace{6mm}
+\begin{tikzpicture}[x=55mm,y=34mm,font=\sffamily\fontsize{24}{28}\selectfont]
+\foreach \t in {0,1,2,3,4} {
+  \draw[ink!15,line width=1pt] (0,\t) -- (4,\t);
+  \node[below] at (\t,0) {\t};
+  \node[left] at (0,\t) {\t};
+}
+\draw[ink,line width=2pt] (0,4.2) -- (0,0) -- (4.2,0);
+\draw[teal,line width=5pt] (0,0) -- (4,4) node[right] {Distance};
+\draw[rust,line width=5pt,domain=0:2,samples=81,variable=\t] plot ({\t*\t},\t);
+\node[right,rust] at (4,2) {Norm};
+\node[below] at (2,-0.42) {Time horizon};
+\end{tikzpicture}
+\par\vspace{5mm}
+At $T=4$ the norm is only $2$. Multiplication by $\sqrt{4}$ recovers the exact distance $4$.
+\end{minipage}
+\par\vfill
+{\color{teal}\rule{\linewidth}{2pt}}\par
+\vspace{6mm}
+\labeltext{Scope \quad Continuous trajectories \hfill Proposition 1 \quad / \quad Equality case}
+\end{document}

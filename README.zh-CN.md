@@ -7,7 +7,7 @@
 [English](README.md) · [贡献者](CONTRIBUTORS.md) · [技能包](#技能包) · [安装](#安装) · [快速开始](#快速开始) · [安全边界](#安全边界)
 
 ![version](https://img.shields.io/badge/version-0.1.0-blue)
-![skills](https://img.shields.io/badge/skills-2-2ea44f)
+![skills](https://img.shields.io/badge/skills-5-2ea44f)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
 </div>
@@ -18,6 +18,7 @@
 </p>
 
 ## 更新记录
+- **2026-12-21** — 新增审稿、逐条回复与 A1 学术海报示例。
 
 - **2026-12-10** — 增加统一的 Skill 版本检查规范，基于 Git Tree SHA 检查更新，保护本地修改并记录科研任务版本，提供 CI 验证。
 
@@ -31,6 +32,9 @@
 
 | 包 | 适用任务 | 入口 |
 | --- | --- | --- |
+| [math-paper-review](skills/math-paper-review/) | 评审数学稿件 | [审稿报告](skills/math-paper-review/README.zh-CN.md) |
+| [rebuttal-writing](skills/rebuttal-writing/) | 核对审稿意见、作者回复与稿件修改 | [回复示例](skills/rebuttal-writing/README.zh-CN.md) |
+| [research-poster](skills/research-poster/) | 生成学术海报并核对印刷尺寸 | [A1 示例](skills/research-poster/README.zh-CN.md) |
 | [`paper-writing`](skills/paper-writing/) | 基于已提供来源起草、修改、组织和审查数学论文，包括 claim-evidence 审查、证明义务检查、符号一致性、公式可读性和 LaTeX 投稿预检。 | [`README`](skills/paper-writing/README.md) · [`SKILL`](skills/paper-writing/SKILL.md) |
 | [`math-beamer`](skills/math-beamer/) | 生成来源可追溯的数学 Beamer，选择可审计模板，编译并检查版式，维护 slide-to-source ledger。 | [`README`](skills/math-beamer/README.zh-CN.md) · [`SKILL`](skills/math-beamer/SKILL.md) · [`预览`](skills/math-beamer/templates/preview-gallery.md) |
 
@@ -44,6 +48,9 @@
 仓库：https://github.com/VeryMath/AI4Math-Writing.git
 分支：main
 Skill 路径：
+- skills/math-paper-review
+- skills/rebuttal-writing
+- skills/research-poster
 - skills/paper-writing
 - skills/math-beamer
 
@@ -62,6 +69,9 @@ Codex 风格本地 discovery 的手工 fallback：
 git clone https://github.com/VeryMath/AI4Math-Writing.git
 cd AI4Math-Writing
 mkdir -p ~/.codex/skills
+ln -s "$PWD/skills/math-paper-review" ~/.codex/skills/math-paper-review
+ln -s "$PWD/skills/rebuttal-writing" ~/.codex/skills/rebuttal-writing
+ln -s "$PWD/skills/research-poster" ~/.codex/skills/research-poster
 ln -s "$PWD/skills/paper-writing" ~/.codex/skills/paper-writing
 ln -s "$PWD/skills/math-beamer" ~/.codex/skills/math-beamer
 ```
@@ -91,15 +101,7 @@ skills/math-beamer/SKILL.md
 
 ## 仓库结构
 
-```text
-AI4Math-Writing/
-├── README.md
-├── README.zh-CN.md
-├── SKILL.md
-└── skills/
-    ├── paper-writing/
-    └── math-beamer/
-```
+[仓库入口](SKILL.md)按任务选择[技能包](skills/)。链接入口时保留完整仓库，在[版本清单](scripts/skill-version.json)中查看源文件和共享依赖。
 
 ## 验证
 

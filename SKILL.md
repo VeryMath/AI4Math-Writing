@@ -19,6 +19,10 @@ writing workflows.
 
 ## Packages
 
+- [math-paper-review](skills/math-paper-review/SKILL.md) for a referee report with reproducible objections.
+- [rebuttal-writing](skills/rebuttal-writing/SKILL.md) for author replies and revision checks.
+- [research-poster](skills/research-poster/SKILL.md) for a one-page conference poster with source mapping.
+
 - `skills/paper-writing/`: draft, revise, structure, and audit mathematical
   paper text from provided notes, proofs, experiment logs, references, and
   reviewer feedback. Read `SKILL.md` and `README.md` before use.
