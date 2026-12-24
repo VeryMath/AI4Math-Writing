@@ -21,6 +21,8 @@ review, and submission-ready LaTeX checks.
 ## Changelog
 - **2026-12-21** — Add a referee report, a response with revision checks and a printable A1 poster.
 
+- **2026-12-21** — Use this repository’s version checker in the paper-writing maintenance instructions.
+
 - **2026-12-10** — Add a host-independent Skill Version Check Protocol with Git Tree SHA update checks, local-change protection, research task version records, and CI validation.
 
 ## What This Repository Is

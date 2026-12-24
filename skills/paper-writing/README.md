@@ -102,9 +102,10 @@ Use these checkpoint words:
 
 ## Maintainer Checks
 
-Run the root validation suite from the organizer repository:
+Run these checks at the root of AI4Math-Writing with Python 3.10+ and Git.
+The first checks Skill registration and the second runs the repository tests.
 
 ```bash
+python3 -B scripts/check_skill_version.py --validate
 python3 -m unittest discover -s tests -v
-python3 scripts/validate_skill_repo.py
 ```

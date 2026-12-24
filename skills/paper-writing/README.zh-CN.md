@@ -92,9 +92,9 @@ human goal
 
 ## 维护检查
 
-在整理仓库根目录运行：
+在 AI4Math-Writing 仓库根目录使用 Python 3.10+ 和 Git，检查 Skill 注册信息并运行仓库测试。
 
 ```bash
+python3 -B scripts/check_skill_version.py --validate
 python3 -m unittest discover -s tests -v
-python3 scripts/validate_skill_repo.py
 ```
