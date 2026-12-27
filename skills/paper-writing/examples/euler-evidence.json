@@ -1,0 +1,18 @@
+{
+  "schema": "verymath-evidence-v1",
+  "revision": "euler-quadratic-v1",
+  "claims": [
+    {
+      "id": "all-prime",
+      "statement": "Every n²+n+41 with a nonnegative integer n is prime.",
+      "assumptions": "Integers n ≥ 0. Prime means a positive integer with exactly two positive divisors.",
+      "judgment": "refuted",
+      "limits": "At n=40, 1600+40+41=1681=41². This refutes the universal statement without determining prime density.",
+      "evidence": [
+        {"path":"input.json", "sha256":"916be9c711703a0787bb69d931052bbc9c55a7e0f146656f647cea2f0fc3e4fc",
+         "kind":"counterexample", "verification":"checked", "scope":"One exact counterexample",
+         "locator":"stop_inclusive = 40, linear = 1, constant = 41"}
+      ]
+    }
+  ]
+}

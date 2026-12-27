@@ -53,6 +53,13 @@ citation-needed markers, and recommended next source checks.
 
 ## Quick Start
 
+Run `python3 scripts/evidence.py examples/euler-evidence.json --sources ../research-compendium/examples/euler`.
+The exact factorization at n=40 permits reporting a refutation. Pass a `verymath-evidence-v1`
+record from `research-evaluation` or `co-math evidence` in the same way. Use `-` for stdin.
+Set `--sources` to the material directory and `--previous` to an earlier record to check for
+changed assumptions. Inspect each claim's ceiling, flags, dependencies and sharing limits.
+An open assertion stays out of the draft. A file match alone does not establish independent review.
+
 ```text
 Use this repository's paper-writing workflow.
 

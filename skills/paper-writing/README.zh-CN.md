@@ -45,6 +45,9 @@ obligation notes、不受支持的表述、需要补引用的位置，以及下�
 
 ## 快速开始
 
+运行 `python3 scripts/evidence.py examples/euler-evidence.json --sources ../research-compendium/examples/euler`。在 n=40 处的分解可以支持反驳原命题。
+同一命令接收 `research-evaluation` 或 `co-math evidence` 输出的 `verymath-evidence-v1` 记录。用 `-` 从标准输入读取，`--sources` 指定原始材料的父目录。加入 `--previous` 比较旧记录，检查前提是否改变。按条核对允许的表述、风险、依赖和分享范围。尚未解决的断言留在问题清单中。文件摘要相符仍需独立复核。
+
 ```text
 Use this repository's paper-writing workflow.
 

@@ -35,6 +35,15 @@ or results that are not supported by the provided evidence.
 
 ## Inputs
 
+Use [the evidence review](scripts/evidence.py) on a `verymath-evidence-v1` record from
+`research-evaluation` before promoting a result. See [an exact counterexample](examples/euler-evidence.json).
+Read the evidence and source scope for every sentence. `scoped_draft` permits drafting within that
+scope, subject to independent review. For `report_refutation`, give the counterexample and retain
+the original claim as refuted. For `withhold`, name the missing check and leave the assertion out.
+Review removed claims, changed assumptions and all affected citations in the draft. A matching
+digest establishes file identity only. Verify the content, credit, permission to share, and any
+formal placeholders, axioms and statement correspondence separately.
+
 - Required: writing goal, target section or deliverable, and source materials.
 - Optional: target venue, audience, style constraints, citation policy, reviewer
   comments, theorem/proof files, experiment logs, figures, or bibliography.

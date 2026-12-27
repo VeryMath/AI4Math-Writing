@@ -1,7 +1,17 @@
 {
   "repository": "VeryMath/AI4Math-Writing",
   "ref": "main",
+  "schema_version": 2,
+  "packages": {
+    "skills/math-beamer":{"id":"math-beamer","version":"0.1.0-preview.1","channel":"preview","result_impact":"none","change":"Register Beamer generation and checks.","checks":["python -m unittest discover -s tests -p test_math_beamer_skill.py"]},
+    "skills/math-paper-review":{"id":"math-paper-review","version":"0.1.0-preview.1","channel":"preview","result_impact":"none","change":"Register the mathematical review example.","checks":["python skills/math-paper-review/scripts/scaling.py"]},
+    "skills/paper-writing":{"id":"paper-writing","version":"0.2.0-preview.1","channel":"preview","result_impact":"implementation","change":"Use reviewed evidence records and limit the scope of claims.","checks":["python -m unittest discover -s tests -p test_evidence_records.py"]},
+    "skills/rebuttal-writing":{"id":"rebuttal-writing","version":"0.1.0-preview.1","channel":"preview","result_impact":"none","change":"Record review dependencies.","checks":["python -m unittest discover -s tests -p test_revision.py"]},
+    "skills/research-poster":{"id":"research-poster","version":"0.1.0-preview.1","channel":"preview","result_impact":"none","change":"Record manuscript and evidence dependencies.","checks":[]},
+    "skills/research-compendium":{"id":"research-compendium","version":"0.1.0-preview.1","channel":"preview","result_impact":"unknown","change":"Prepare portable research evidence for rechecking.","checks":["python -m unittest discover -s tests -p test_research_compendium.py"]}
+  },
   "skills": {
+    "skills/research-compendium/SKILL.md": "skills/research-compendium",
     "SKILL.md": ".",
     "skills/math-paper-review/SKILL.md": "skills/math-paper-review",
     "skills/rebuttal-writing/SKILL.md": "skills/rebuttal-writing",
@@ -16,6 +26,7 @@
     "skills/paper-writing/skills/proof-obligation-and-assumption-audit/SKILL.md": "skills/paper-writing"
   },
   "dependencies": {
+    "skills/paper-writing": ["skills/research-compendium/examples/euler"],
     "skills/rebuttal-writing": ["skills/math-paper-review/examples"],
     "skills/research-poster": ["skills/rebuttal-writing/examples", "skills/math-paper-review/scripts"]
   },

@@ -19,6 +19,8 @@ writing workflows.
 
 ## Packages
 
+- [research-compendium](skills/research-compendium/SKILL.md) for portable inputs, replay commands, evidence and distribution limits.
+
 - [math-paper-review](skills/math-paper-review/SKILL.md) for a referee report with reproducible objections.
 - [rebuttal-writing](skills/rebuttal-writing/SKILL.md) for author replies and revision checks.
 - [research-poster](skills/research-poster/SKILL.md) for a one-page conference poster with source mapping.
