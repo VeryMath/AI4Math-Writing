@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "revision": "euler-quadratic-v1",
+  "environment": "Python 3.10+ standard library, checked with CPython 3.13.5. No network, external data or random seed.",
+  "command": ["python3", "-I", "replay.py"],
+  "files": {
+    "input.json": {
+      "role": "input",
+      "source": "Exact problem definition. Evaluate n^2+n+41 for integers 0 through 40 inclusive.",
+      "sha256": "916be9c711703a0787bb69d931052bbc9c55a7e0f146656f647cea2f0fc3e4fc"
+    },
+    "replay.py": {
+      "role": "code",
+      "source": "Included trial-division implementation for this example, MIT.",
+      "sha256": "55254d680aa3cbd1e442cf9c466a40102d9045344dc30dec1cf9de213b95a5fe"
+    },
+    "LICENSE": {
+      "role": "notice",
+      "source": "VeryMath AI4Math-Writing repository license.",
+      "sha256": "8bebb2dd7ff5187d19257abd97847205493225ac9c86b53be625813a16655d3e"
+    }
+  },
+  "claims": [
+    {
+      "id": "first",
+      "statement": "The first composite occurs at n=40, after 40 prime values starting at n=0.",
+      "evidence": ["input.json", "replay.py"],
+      "checks": {
+        "first_index": {"expected": "40", "atol": "0", "rtol": "0"},
+        "primes_before": {"expected": "40", "atol": "0", "rtol": "0"}
+      }
+    },
+    {
+      "id": "factor",
+      "statement": "At n=40 the polynomial equals 1681 and its smallest divisor greater than one is 41.",
+      "evidence": ["input.json", "replay.py"],
+      "checks": {
+        "value": {"expected": "1681", "atol": "0", "rtol": "0"},
+        "factor": {"expected": "41", "atol": "0", "rtol": "0"}
+      }
+    }
+  ],
+  "restricted": [],
+  "limits": "Finite integer search only. No claim about prime density or other polynomials."
+}
